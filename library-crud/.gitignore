@@ -1,0 +1,6 @@
+db.properties
+*.class
+*.jar
+target/
+audit.log
+exports/
